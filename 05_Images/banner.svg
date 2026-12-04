@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" width="1400" height="320" role="img" aria-labelledby="bt bd">
+  <title id="bt">Phase 1 Trial Data Analysis of Intralesional Active Vaccine Immunotherapy in Advanced Skin Carcinoma: MCC or cSCC</title>
+  <desc id="bd">SAS Studio programs for Tables, Listings and Figures using CDISC SDTM and ADaM datasets. Cancer awareness ribbon, clinical trial checklist and vaccine syringe icons.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0F2F3A"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1400" height="320" rx="16" fill="url(#grid)"/>
+  <circle cx="1290" cy="40" r="170" fill="#2DD4BF" fill-opacity="0.07"/>
+  <circle cx="90" cy="300" r="130" fill="#F59E0B" fill-opacity="0.06"/>
+
+  <!-- ECG pulse line -->
+  <path d="M0 302 H470 l14 0 l10 -20 l14 40 l12 -34 l8 14 H900 l14 0 l10 -20 l14 40 l12 -34 l8 14 H1400" fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Cancer awareness ribbon (left) -->
+  <g transform="translate(130 148)" fill="none" stroke="#F59E0B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 40 C-62 0 -54 -78 0 -78 C54 -78 62 0 0 40"/>
+    <path d="M0 40 L-42 122"/>
+    <path d="M0 40 L42 122"/>
+  </g>
+
+  <!-- Clinical trial checklist (right) -->
+  <g transform="translate(1285 108)">
+    <rect x="-48" y="-56" width="96" height="116" rx="12" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
+    <rect x="-24" y="-68" width="48" height="22" rx="7" fill="#0F766E" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
+    <g fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-32 -20 l7 7 l12 -14"/>
+      <path d="M-32 10 l7 7 l12 -14"/>
+      <path d="M-32 40 l7 7 l12 -14"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.75" stroke-width="4" stroke-linecap="round">
+      <path d="M0 -20 H34"/>
+      <path d="M0 10 H34"/>
+      <path d="M0 40 H34"/>
+    </g>
+  </g>
+
+  <!-- Vaccine syringe (right, below checklist) -->
+  <g transform="translate(1285 238) rotate(-28)">
+    <rect x="-46" y="-11" width="76" height="22" rx="5" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
+    <rect x="-24" y="-8" width="50" height="16" rx="3" fill="#2DD4BF" fill-opacity="0.75"/>
+    <path d="M-46 0 H-70" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-72 -14 V14" stroke="#ffffff" stroke-opacity="0.85" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-30 -18 V18" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
+    <path d="M30 0 H62" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Text -->
+  <text x="700" y="54" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#5EEAD4">ONCOLOGY  ·  CLINICAL TRIAL DATA ANALYSIS</text>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <text x="700" y="117" font-size="38">Phase 1 Trial Data Analysis of</text>
+    <text x="700" y="166" font-size="38">Intralesional Active Vaccine Immunotherapy</text>
+    <text x="700" y="215" font-size="38">in Advanced Skin Carcinoma: MCC or cSCC</text>
+  </g>
+
+  <rect x="640" y="234" width="120" height="3" rx="1.5" fill="#F59E0B"/>
+  <text x="700" y="270" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#CBD5E1">SAS Studio  ·  CDISC SDTM  ·  ADaM  ·  Tables, Listings and Figures</text>
+</svg>
