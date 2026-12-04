@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="1400" height="380" role="img" aria-labelledby="bt bd">
   <title id="bt">Phase 1 Trial Data Analysis of Intralesional Active Vaccine Immunotherapy in Advanced Skin Carcinoma: MCC or cSCC</title>
-  <desc id="bd">SAS 9.4 and SAS Studio programs for Tables, Listings and Figures using CDISC SDTM and ADaM datasets. Cancer awareness ribbon emblem, clinical trial checklist and vaccine syringe icons.</desc>
+  <desc id="bd">SAS 9.4 and SAS Studio programs for Tables, Listings and Figures using CDISC SDTM and ADaM datasets. 3D cancer awareness ribbon emblem, clinical trial checklist and vaccine syringe icons.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1220"/>
@@ -8,6 +8,25 @@
       <stop offset="1" stop-color="#14998B"/>
     </linearGradient>
     <clipPath id="round"><rect width="1400" height="380" rx="20"/></clipPath>
+
+    <!-- emblem plate -->
+    <radialGradient id="plate" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.18"/>
+    </radialGradient>
+
+    <!-- 3D ribbon -->
+    <linearGradient id="ribbonGrad" gradientUnits="userSpaceOnUse" x1="-70" y1="-95" x2="70" y2="125">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="0.45" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+
+    <path id="pLoop" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M0 30 C-72 -10 -64 -92 0 -92 C64 -92 72 -10 0 30"/>
+    <path id="pTailR" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M0 30 L50 122"/>
+    <path id="pTailL" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M0 30 L-50 122"/>
   </defs>
 
   <g clip-path="url(#round)">
@@ -22,15 +41,27 @@
     <!-- ECG pulse -->
     <path d="M450 345 H700 l14 0 l10 -22 l14 44 l12 -36 l8 14 H1400" fill="none" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
-    <!-- emblem: ring, cross, awareness ribbon -->
-    <circle cx="230" cy="190" r="140" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4"/>
-    <circle cx="230" cy="190" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
-    <rect x="160" y="165" width="140" height="50" rx="14" fill="#ffffff" fill-opacity="0.13"/>
-    <rect x="205" y="120" width="50" height="140" rx="14" fill="#ffffff" fill-opacity="0.13"/>
-    <g transform="translate(230 158)" fill="none" stroke="#F59E0B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M0 40 C-60 2 -52 -74 0 -74 C52 -74 60 2 0 40"/>
-      <path d="M0 40 L-40 118"/>
-      <path d="M0 40 L40 118"/>
+    <!-- emblem plate -->
+    <circle cx="230" cy="190" r="140" fill="url(#plate)" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4"/>
+    <circle cx="230" cy="190" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+
+    <!-- 3D awareness ribbon -->
+    <g transform="translate(230 176)">
+      <!-- loop -->
+      <use href="#pLoop" stroke="#000000" stroke-opacity="0.4" stroke-width="26" transform="translate(7 11)" filter="url(#blur)"/>
+      <use href="#pLoop" stroke="#92400E" stroke-width="27"/>
+      <use href="#pLoop" stroke="url(#ribbonGrad)" stroke-width="20"/>
+      <use href="#pLoop" stroke="#FFFBEB" stroke-opacity="0.75" stroke-width="5" transform="translate(-4 -5)"/>
+      <!-- right tail (behind) -->
+      <use href="#pTailR" stroke="#000000" stroke-opacity="0.4" stroke-width="26" transform="translate(7 11)" filter="url(#blur)"/>
+      <use href="#pTailR" stroke="#92400E" stroke-width="27"/>
+      <use href="#pTailR" stroke="url(#ribbonGrad)" stroke-width="20"/>
+      <use href="#pTailR" stroke="#FFFBEB" stroke-opacity="0.6" stroke-width="5" transform="translate(-4 -3)"/>
+      <!-- left tail (on top) -->
+      <use href="#pTailL" stroke="#000000" stroke-opacity="0.45" stroke-width="26" transform="translate(7 11)" filter="url(#blur)"/>
+      <use href="#pTailL" stroke="#92400E" stroke-width="27"/>
+      <use href="#pTailL" stroke="url(#ribbonGrad)" stroke-width="20"/>
+      <use href="#pTailL" stroke="#FFFBEB" stroke-opacity="0.75" stroke-width="5" transform="translate(-4 -3)"/>
     </g>
 
     <!-- faint trial checklist (right) -->
