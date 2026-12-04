@@ -1,67 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" width="1400" height="320" role="img" aria-labelledby="bt bd">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 380" width="1400" height="380" role="img" aria-labelledby="bt bd">
   <title id="bt">Phase 1 Trial Data Analysis of Intralesional Active Vaccine Immunotherapy in Advanced Skin Carcinoma: MCC or cSCC</title>
-  <desc id="bd">SAS Studio programs for Tables, Listings and Figures using CDISC SDTM and ADaM datasets. Cancer awareness ribbon, clinical trial checklist and vaccine syringe icons.</desc>
+  <desc id="bd">SAS 9.4 and SAS Studio programs for Tables, Listings and Figures using CDISC SDTM and ADaM datasets. Cancer awareness ribbon emblem, clinical trial checklist and vaccine syringe icons.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="0.55" stop-color="#0F2F3A"/>
-      <stop offset="1" stop-color="#0F766E"/>
+      <stop offset="0.5" stop-color="#0F3B45"/>
+      <stop offset="1" stop-color="#14998B"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
-    </pattern>
+    <clipPath id="round"><rect width="1400" height="380" rx="20"/></clipPath>
   </defs>
 
-  <rect width="1400" height="320" rx="16" fill="url(#bg)"/>
-  <rect width="1400" height="320" rx="16" fill="url(#grid)"/>
-  <circle cx="1290" cy="40" r="170" fill="#2DD4BF" fill-opacity="0.07"/>
-  <circle cx="90" cy="300" r="130" fill="#F59E0B" fill-opacity="0.06"/>
+  <g clip-path="url(#round)">
+    <rect width="1400" height="380" fill="url(#bg)"/>
+    <circle cx="1250" cy="30" r="190" fill="#2DD4BF" fill-opacity="0.07"/>
+    <circle cx="60" cy="360" r="150" fill="#F59E0B" fill-opacity="0.06"/>
 
-  <!-- ECG pulse line -->
-  <path d="M0 302 H470 l14 0 l10 -20 l14 40 l12 -34 l8 14 H900 l14 0 l10 -20 l14 40 l12 -34 l8 14 H1400" fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- waves -->
+    <path d="M0 330 C200 290 400 360 700 325 C1000 290 1200 350 1400 320 V380 H0 Z" fill="#ffffff" fill-opacity="0.08"/>
+    <path d="M0 352 C250 322 500 376 800 346 C1050 322 1250 366 1400 346 V380 H0 Z" fill="#ffffff" fill-opacity="0.07"/>
 
-  <!-- Cancer awareness ribbon (left) -->
-  <g transform="translate(130 148)" fill="none" stroke="#F59E0B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 40 C-62 0 -54 -78 0 -78 C54 -78 62 0 0 40"/>
-    <path d="M0 40 L-42 122"/>
-    <path d="M0 40 L42 122"/>
-  </g>
+    <!-- ECG pulse -->
+    <path d="M450 345 H700 l14 0 l10 -22 l14 44 l12 -36 l8 14 H1400" fill="none" stroke="#5EEAD4" stroke-opacity="0.35" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <!-- Clinical trial checklist (right) -->
-  <g transform="translate(1285 108)">
-    <rect x="-48" y="-56" width="96" height="116" rx="12" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
-    <rect x="-24" y="-68" width="48" height="22" rx="7" fill="#0F766E" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
-    <g fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-32 -20 l7 7 l12 -14"/>
-      <path d="M-32 10 l7 7 l12 -14"/>
-      <path d="M-32 40 l7 7 l12 -14"/>
+    <!-- emblem: ring, cross, awareness ribbon -->
+    <circle cx="230" cy="190" r="140" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4"/>
+    <circle cx="230" cy="190" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="160" y="165" width="140" height="50" rx="14" fill="#ffffff" fill-opacity="0.13"/>
+    <rect x="205" y="120" width="50" height="140" rx="14" fill="#ffffff" fill-opacity="0.13"/>
+    <g transform="translate(230 158)" fill="none" stroke="#F59E0B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 40 C-60 2 -52 -74 0 -74 C52 -74 60 2 0 40"/>
+      <path d="M0 40 L-40 118"/>
+      <path d="M0 40 L40 118"/>
     </g>
-    <g stroke="#ffffff" stroke-opacity="0.75" stroke-width="4" stroke-linecap="round">
-      <path d="M0 -20 H34"/>
-      <path d="M0 10 H34"/>
-      <path d="M0 40 H34"/>
+
+    <!-- faint trial checklist (right) -->
+    <g transform="translate(1320 130)" opacity="0.4">
+      <rect x="-48" y="-56" width="96" height="116" rx="12" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="3"/>
+      <rect x="-24" y="-68" width="48" height="22" rx="7" fill="#0F766E" stroke="#ffffff" stroke-width="3"/>
+      <g fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-32 -20 l7 7 l12 -14"/><path d="M-32 10 l7 7 l12 -14"/><path d="M-32 40 l7 7 l12 -14"/>
+      </g>
+      <g stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+        <path d="M0 -20 H34"/><path d="M0 10 H34"/><path d="M0 40 H34"/>
+      </g>
     </g>
+
+    <!-- faint vaccine syringe (right) -->
+    <g transform="translate(1320 270) rotate(-28)" opacity="0.4">
+      <rect x="-46" y="-11" width="76" height="22" rx="5" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-width="3"/>
+      <rect x="-24" y="-8" width="50" height="16" rx="3" fill="#2DD4BF"/>
+      <path d="M-46 0 H-70" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-72 -14 V14" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-30 -18 V18" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M30 0 H62" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- text -->
+    <text x="450" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#5EEAD4">ONCOLOGY  ·  CLINICAL TRIAL DATA ANALYSIS</text>
+    <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="34" fill="#FFFFFF">
+      <text x="450" y="140">Phase 1 Trial Data Analysis of</text>
+      <text x="450" y="188">Intralesional Active Vaccine Immunotherapy</text>
+      <text x="450" y="236">in Advanced Skin Carcinoma: MCC or cSCC</text>
+    </g>
+    <rect x="450" y="256" width="785" height="2" fill="#ffffff" fill-opacity="0.55"/>
+    <text x="450" y="292" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#E2E8F0">SAS 9.4  ·  SAS Studio  ·  CDISC SDTM / ADaM  ·  TLFs</text>
   </g>
-
-  <!-- Vaccine syringe (right, below checklist) -->
-  <g transform="translate(1285 238) rotate(-28)">
-    <rect x="-46" y="-11" width="76" height="22" rx="5" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3"/>
-    <rect x="-24" y="-8" width="50" height="16" rx="3" fill="#2DD4BF" fill-opacity="0.75"/>
-    <path d="M-46 0 H-70" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
-    <path d="M-72 -14 V14" stroke="#ffffff" stroke-opacity="0.85" stroke-width="5" stroke-linecap="round"/>
-    <path d="M-30 -18 V18" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
-    <path d="M30 0 H62" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
-  </g>
-
-  <!-- Text -->
-  <text x="700" y="54" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#5EEAD4">ONCOLOGY  ·  CLINICAL TRIAL DATA ANALYSIS</text>
-
-  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">
-    <text x="700" y="117" font-size="38">Phase 1 Trial Data Analysis of</text>
-    <text x="700" y="166" font-size="38">Intralesional Active Vaccine Immunotherapy</text>
-    <text x="700" y="215" font-size="38">in Advanced Skin Carcinoma: MCC or cSCC</text>
-  </g>
-
-  <rect x="640" y="234" width="120" height="3" rx="1.5" fill="#F59E0B"/>
-  <text x="700" y="270" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#CBD5E1">SAS Studio  ·  CDISC SDTM  ·  ADaM  ·  Tables, Listings and Figures</text>
 </svg>
